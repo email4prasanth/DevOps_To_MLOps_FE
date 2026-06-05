@@ -19,11 +19,14 @@
 
 ### Feature Scaling
 - Two types of scaling 
-    1. min-max scaling: Transforms values to a specified range, typically [0,1]
+    1. min-max scaling: Transforms values to a specified range, typically [0,1].
+
     $$
     x_{\text{scaled}} = \frac{x - x_{\min}}{x_{\max} - x_{\min}}
     $$
+
     2. standard scaling: Transforms data to have mean 0 and standard deviation 1.
+    
     $$
     z = \frac{x - \mu}{\sigma}
     $$
