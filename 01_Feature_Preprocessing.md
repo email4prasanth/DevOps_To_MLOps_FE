@@ -1,4 +1,5 @@
 - Feature Preprocessing = Improve existing features.
+
 | Method                               | Example                                                 |
 | ------------------------------------ | ------------------------------------------------------- |
 | **Feature Transformation**           | Temperature 38°C → Normalized value 0.85                |
@@ -8,6 +9,7 @@
 | **Outlier Treatment**                | Temperature 100°C → Correct/remove extreme value        |
 | **Feature Discretization (Binning)** | Temperature 38°C → "Very Hot"                           |
 | **Feature Selection**                | Keep Temperature and Holiday, remove irrelevant columns |
+
 ### Feature Transformation
 - Example:
 - Replacing variable by function like log, exp, square/cube, Reciprocal.
