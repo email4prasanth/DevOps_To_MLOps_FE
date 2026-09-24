@@ -1,14 +1,20 @@
 - Feature Preprocessing = Improve existing features.
 
-| Method                               | Example                                                 |
-| ------------------------------------ | ------------------------------------------------------- |
-| **Feature Transformation**           | Temperature 38°C → Normalized value 0.85                |
-| **Feature Scaling**                  | Sales 500 → Scale between 0 and 1                       |
-| **Feature Encoding**                 | Chennai → 1, Bangalore → 2                              |
-| **Missing Value Handling**           | Missing temperature → Replace with average temperature  |
-| **Outlier Treatment**                | Temperature 100°C → Correct/remove extreme value        |
-| **Feature Discretization (Binning)** | Temperature 38°C → "Very Hot"                           |
-| **Feature Selection**                | Keep Temperature and Holiday, remove irrelevant columns |
+| Method                       | Example                                                              |
+| ---------------------------- | -------------------------------------------------------------------- |
+| **Feature Transformation**   | Convert Temperature from °F to °C, apply log transformation to sales |
+| **Feature Scaling**          | Normalize Temperature from 38°C → 0.85                               |
+| **One-Hot Encoding**         | Season = Summer → [1,0,0,0]                                          |
+| **Label Encoding**           | Chennai = 1, Mumbai = 2, Delhi = 3                                   |
+| **Combine Sparse Classes**   | Rare events (Hackathon, Seminar, Workshop) → "Other Events"          |
+| **Missing Value Imputation** | Fill missing Temperature with average value                          |
+| **Outlier Treatment**        | Replace abnormal Temperature = 80°C with reasonable value            |
+| **Binning / Discretization** | Temperature → Cool, Warm, Hot, Very Hot                              |
+| **Text Cleaning**            | "Sports Day", "sports day" → "Sports Day"                            |
+| **Feature Selection**        | Remove irrelevant columns such as Record ID                          |
+| **Handling Skewness**        | Log-transform highly skewed Sales data                               |
+| **Standardization**          | Convert features to mean = 0, std = 1                                |
+
 
 ### Feature Transformation
 - Example:
@@ -16,6 +22,7 @@
 - Right skewed ---> log (x+c) or nth root ---> gaussian
 - left skewed ---> exp or pow ---> gaussian
 - multipling each sample does not effect the data
+- Choose any cloumn with numerical values, lets say Item_Visibility
 
 ### Feature Scaling
 - Two types of scaling 
@@ -26,7 +33,8 @@
     $$
 
     2. standard scaling: Transforms data to have mean 0 and standard deviation 1.
-    
+
     $$
     z = \frac{x - \mu}{\sigma}
     $$
+- Choose any two cloumn with numerical values, lets say Item_Visibility, MRP
